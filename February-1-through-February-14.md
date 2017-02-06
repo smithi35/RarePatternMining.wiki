@@ -1,3 +1,5 @@
 # Second Reporting Period
 
 For this period I plan to put some real work into the code of the software prototype, some minor work into the report, and to continue researching rare pattern mining. 
+
+(Feb. 6) At this point I am leaning towards working on a modification of the FP-Growth algorithm. This algorithm arranges frequent patterns into a tree data structure, from which the transaction database can be reconstructed. The frequent patterns are then constructed recursively using projections of the FP-tree. I am currently working on proving that an RP-tree can be used to recursively collect rare patterns from a tree data structure, in order to efficiently create a list of rare patterns from a transaction database.
