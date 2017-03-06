@@ -1,0 +1,7 @@
+March 6
+
+I'm having a tough time coming up with the code I need to recursively examine my RPTree data structure. As I understand the concept from my notes, I need to traverse to the bottom of the tree repeatedly. Each node, on its own, will be a rare itemset, for starters. It gets a good deal more complicated with sets containing 2 or more items. I could just combine the different sets provided they are connected in the tree, but that would just be a bastardization of the apriori algorithm, one that is decidedly less efficient than what I have in mind. 
+
+The function in the Node class should be similar to this. First, there will be a public method to prime the recursion, and return the final itemset array. This function will ensure that there are no duplicates as well, and potentially sort it in some way for the sake of the readability of the final product. This public function will be reponsible for calling the private recursive function which will also return an array of itemsets containing an itemset for itself, and any of the sets containing it, as well as the support for each of those sets. The base case of this function will be when it has no more children to examine, in order to avoid a NULLPointerException.
+
+From this description, I can tell that the Itemset array itself is going to be a bit of a problem. But an ItemSetSet class would just be ridiculous, so each time the recursive function receives an itemset it will call a method which will combine the new itemsets with the one it already has.
