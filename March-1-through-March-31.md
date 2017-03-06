@@ -1,4 +1,6 @@
-# March 6
+# Third Reporting Period
+
+##  March 6
 
 I'm having a tough time coming up with the code I need to recursively examine my RPTree data structure. As I understand the concept from my notes, I need to traverse to the bottom of the tree repeatedly. Each node, on its own, will be a rare itemset, for starters. It gets a good deal more complicated with sets containing 2 or more items. I could just combine the different sets provided they are connected in the tree, but that would just be a bastardization of the apriori algorithm, one that is decidedly less efficient than what I have in mind. 
 
