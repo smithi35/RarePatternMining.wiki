@@ -10,4 +10,8 @@ From this description, I can tell that the Itemset array itself is going to be a
 
 ##March 12
 
-I spent a fair bit of time today fixing my quick sort algorithms. To do that I ended up having to start from scratch, but I ended up getting it right eventually. Next I need to re-address the way I add transactions to the RPTree. I should be able to do so recursively, rather than iteratively
+I spent a fair bit of time today fixing my quick sort algorithms. To do that I ended up having to start from scratch, but I ended up getting it right eventually. After that I revised the way that transactions are added to the tree. It was already done recursively, but now the order of items in the transaction(s) is no longer relevant. This should significantly reduce the size of the tree. 
+
+Next I need to take another look at examining the tree itself. I think I'm getting the right size of the tree from my recursive count method, so I just need to find a good way to find all the rare itemsets in the tree. I think I'm going to put together a linkedlist class to do so. That way I don't need to try to predict the number of itemsets.
+
+In the future it might also be worthwhile to put together a versatile linkedlist class that'll be able to store different kinds of subclasses of an abstract class.
