@@ -15,3 +15,11 @@ I spent a fair bit of time today fixing my quick sort algorithms. To do that I e
 Next I need to take another look at examining the tree itself. I think I'm getting the right size of the tree from my recursive count method, so I just need to find a good way to find all the rare itemsets in the tree. I think I'm going to put together a linkedlist class to do so. That way I don't need to try to predict the number of itemsets.
 
 In the future it might also be worthwhile to put together a versatile linkedlist class that'll be able to store different kinds of subclasses of an abstract class.
+
+## March 13
+
+I confirmed that the way transactions were being added to the tree was correct, though not as efficient as it could have been. So I changed it to add the transactions with the most items first.
+
+I also did some refactoring. I found the Transaction arrays to be a bit cumbersome, so I wrote a TransactionList class that will put the longest transaction at the front of the list, and handle most of the code that deals with the old TRansaction array.
+
+Next I am going to take another look at examining the tree structure.
