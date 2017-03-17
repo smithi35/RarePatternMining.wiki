@@ -20,6 +20,10 @@ In the future it might also be worthwhile to put together a versatile linkedlist
 
 I confirmed that the way transactions were being added to the tree was correct, though not as efficient as it could have been. So I changed it to add the transactions with the most items first.
 
-I also did some refactoring. I found the Transaction arrays to be a bit cumbersome, so I wrote a TransactionList class that will put the longest transaction at the front of the list, and handle most of the code that deals with the old TRansaction array.
+I also did some refactoring. I found the Transaction arrays to be a bit cumbersome, so I wrote a TransactionList class that will put the longest transaction at the front of the list, and handle most of the code that deals with the old Transaction array.
 
 Next I am going to take another look at examining the tree structure.
+
+## March 17
+
+I am working on refactoring the code so that I can add a more general Set class that I will be using to return all the rare patterns. 
