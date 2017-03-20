@@ -26,4 +26,12 @@ Next I am going to take another look at examining the tree structure.
 
 ## March 17
 
-I am working on refactoring the code so that I can add a more general Set class that I will be using to return all the rare patterns. 
+I am working on refactoring the code so that I can add a more general Set class that I will be using to return all the rare patterns as a set. 
+
+## March 19
+
+The examine method now returns all the rare singleton sets as a single set. The next step is to combine those singleton sets into successively larger sets according to the RPTree.
+
+I've also successfully refactored the code to use a base ListItem class that both the Item and Set classes are derived from. 
+
+Thirdly, I've taken care of the general valgrind errors, but I'm still working on the memory leaks.
