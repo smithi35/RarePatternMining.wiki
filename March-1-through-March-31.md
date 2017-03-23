@@ -35,3 +35,7 @@ The examine method now returns all the rare singleton sets as a single set. The 
 I've also successfully refactored the code to use a base ListItem class that both the Item and Set classes are derived from. 
 
 Thirdly, I've taken care of the general valgrind errors, but I'm still working on the memory leaks.
+
+## March 22
+
+I've got the examine() method working the way I want it to. It returns a collection of rare patterns, though not their correct support values. Additionally, the -1 I have been using as a placeholder value for the root of the tree is showing up in the list of rare patterns. In order to fix this I am going to replace the single root node with a linkedlist of root nodes.
