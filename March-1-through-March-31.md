@@ -39,3 +39,8 @@ Thirdly, I've taken care of the general valgrind errors, but I'm still working o
 ## March 22
 
 I've got the examine() method working the way I want it to. It returns a collection of rare patterns, though not their correct support values. Additionally, the -1 I have been using as a placeholder value for the root of the tree is showing up in the list of rare patterns. In order to fix this I am going to replace the single root node with a linkedlist of root nodes.
+
+## March 26
+It turned out that replacing the single root node for the tree with a linkedlist was not feasible, because it would require two different kinds of node to be used in the same data structure, and the nodes for the linked list would have needed to also manage the tree nodes themselves. 
+
+Instead I used an array of tree nodes to work as the roots for the tree. The functionality is almost exactly the same, there is just a loop that goes through each of the roots in all the methods. For example, adding a transaction to the tree searches for the most appropriate root to add the transaction to, or adds a new root, and then adds the rest of the transaction to the children of that root. Mining or determining the size of the tree is done recursively except for the first step, where the roots are examined iteratively. In the case of the mining method, that means that each loop returns a set of rare itemsets, and then these sets are added to the one that is returned for the tree in its entirety.
