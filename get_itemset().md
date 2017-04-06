@@ -1,4 +1,5 @@
-`  
+`
+
 get_itemset()
 {
 	total = 0
@@ -33,5 +34,6 @@ get_itemset()
 	}
 	
 	return set
-}  
+}
+
 `
