@@ -1,5 +1,3 @@
-'
-
     get_itemset()
     {
 		total = 0
@@ -35,4 +33,3 @@
 		
 		return set
 	}
-'
