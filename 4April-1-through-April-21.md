@@ -13,3 +13,11 @@ I found a bug in the Set::equals method the other day. It only returned true if 
 Today, I finished the rough draft of the report. It is far from the final version, however it is more than long enough. I plan on going over the literature review again in the future because I feel like I haven't taken full advantage of the literature available on rare pattern mining. I am proud, however, of my description of the software in the report. There is a great deal of pseudo-code included in it to cover the important parts of the software.
 
 On the subject of the pseudocode, I should mention that I have created a folder in the repository for the pseudocode. I considered adding it directly to the wiki, but my understanding is that it would have to be as an md file, rather than a txt file, which would require adding two spaces at the end of each line of code in sometimes length files.
+
+## April 11
+
+I spent some time refactoring the code and revising the report. The biggest change I made was to stop copying the transaction when inserting it, and instead move whichever item was added to the tree to the front, and incremented the index representing the front of the array. The Set class still seems a little excessive, so I will most likely remove some more functions in the future.
+
+I have also spent some time revising the report. It's definitely more than ten pages, but many of the pseudo code examples I use are large enough to take up most of a page, so I'm not too worried about the report being too long.
+
+I'm not entirely sure when the presentation is going to be, or even if there is going to be one at this point. I don't plan on putting any pseudo code in the PowerPoint, so I think most of what I'll talk about is how I went about mining the rare item-sets. I'm going to start putting some work into the presentation in the next few days, I want it to be fresh if or when I have to give it.
