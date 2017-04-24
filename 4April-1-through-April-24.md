@@ -21,3 +21,11 @@ I spent some time refactoring the code and revising the report. The biggest chan
 I have also spent some time revising the report. It's definitely more than ten pages, but many of the pseudo code examples I use are large enough to take up most of a page, so I'm not too worried about the report being too long.
 
 I'm not entirely sure when the presentation is going to be, or even if there is going to be one at this point. I don't plan on putting any pseudo code in the PowerPoint, so I think most of what I'll talk about is how I went about mining the rare item-sets. I'm going to start putting some work into the presentation in the next few days, I want it to be fresh if or when I have to give it.
+
+## April 18
+
+I deleted a number of source code files that weren't being used. Also, I removed the Linkable directory, since all the source code files that are left are being linked for the software.
+
+## April 24
+
+There hasn't been much reason to update this journal in the past few days. Most of what I have been doing has been making minor revisions to the report and the software. Nothing substantial. I'll be submitting everything some time in the next few hours.
